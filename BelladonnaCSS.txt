@@ -1,0 +1,147 @@
+/* 🌙 Belladonna CSS · paste into User Settings → Custom CSS */
+
+/* Belladonna · status panel (the 🌙 pill) */
+details.bella-status, details.custom-bella-status {
+  display: inline-block;
+  margin-top: 10px;
+  border: 1px solid rgba(180, 150, 200, 0.35);
+  border-radius: 999px;
+  background: rgba(20, 15, 25, 0.55);
+  font-size: 0.85em;
+}
+details.bella-status[open], details.custom-bella-status[open] {
+  display: block;
+  border-radius: 10px;
+}
+details.bella-status > summary, details.custom-bella-status > summary {
+  cursor: pointer;
+  padding: 2px 12px;
+  list-style: none;
+  opacity: 0.75;
+}
+details.bella-status > summary::-webkit-details-marker,
+details.custom-bella-status > summary::-webkit-details-marker { display: none; }
+.bella-status-body, .custom-bella-status-body {
+  white-space: pre-line;
+  padding: 6px 12px 10px;
+  line-height: 1.5;
+}
+
+/* Belladonna · tracker sections inside the pill */
+.bella-status-body:has(details), .custom-bella-status-body:has(details) {
+  white-space: normal;
+}
+.bella-status-body details, .custom-bella-status-body details {
+  white-space: pre-line;
+  margin: 2px 0;
+}
+.bella-status-body summary, .custom-bella-status-body summary {
+  cursor: pointer;
+  opacity: 0.85;
+}
+
+/* Belladonna · phone bubbles (texting-app look) */
+.mes .mes_text p:has(> .bella-sms), .mes .mes_text p:has(> .custom-bella-sms) {
+  margin: 0 !important;
+}
+.bella-sms, .custom-bella-sms {
+  display: block !important;
+  width: fit-content;
+  max-width: 72%;
+  margin: 3px 0 !important;
+  padding: 6px 12px 7px !important;
+  border-radius: 18px 18px 18px 5px;
+  background: linear-gradient(160deg, rgba(103, 64, 142, 0.55), rgba(78, 112, 176, 0.35)) !important;
+  border: 1px solid rgba(202, 168, 245, 0.25);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  font-size: 0.92em;
+  line-height: 1.35;
+}
+.bella-sms-from, .custom-bella-sms-from {
+  display: block;
+  font-size: 0.72em;
+  letter-spacing: 0.03em;
+  opacity: 0.6;
+  margin-bottom: 1px;
+}
+/* texts the player sends sit on the right, in a lighter bubble */
+.mes[is_user="true"] .bella-sms, .mes[is_user="true"] .custom-bella-sms {
+  margin-left: auto !important;
+  border-radius: 18px 18px 5px 18px;
+  background: linear-gradient(160deg, rgba(202, 168, 245, 0.45), rgba(153, 132, 212, 0.35)) !important;
+}
+
+/* Belladonna · header box: the first line of every AI reply (CSS only, no regex) */
+.mes:not([is_user="true"]) .mes_text > p:first-child {
+  display: table;
+  max-width: 100%;
+  margin: 0 0 12px !important;
+  padding: 4px 14px;
+  border-radius: 14px;
+  background: rgba(103, 64, 142, 0.35);
+  border: 1px solid rgba(180, 150, 200, 0.35);
+  font-size: 0.85em;
+  letter-spacing: 0.02em;
+}
+
+/* Belladonna · pretty text colors (change the hex codes to recolor) */
+:root {
+  /* you (your character) */
+  --bella-user-speech:  linear-gradient(90deg, #4E70B0, #8AADEF);
+  --bella-user-shout:   linear-gradient(90deg, #92B4F4, #E4EDFF);
+  --bella-user-whisper: linear-gradient(90deg, #6F8BD4, #CFD2DA);
+  /* everyone the AI plays */
+  --bella-cast-speech:  linear-gradient(90deg, #67408E, #867399);
+  --bella-cast-shout:   linear-gradient(90deg, #CAA8F5, #E3D8EE);
+  --bella-cast-whisper: linear-gradient(90deg, #9984D4, #CABDD8);
+  /* the lead character (lines the model wraps in lead tags) */
+  --bella-lead-speech:  linear-gradient(90deg, #D782BA, #D7B7CC);
+  --bella-lead-shout:   linear-gradient(90deg, #C5A2BD, #FFF2FA);
+  --bella-lead-whisper: linear-gradient(90deg, #C391AE, #FFECF8);
+}
+
+/* Belladonna · pretty text rules (no need to touch these) */
+.mes .mes_text q {
+  background-image: var(--bella-cast-speech);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.mes[is_user="true"] .mes_text q { background-image: var(--bella-user-speech); }
+.mes .mes_text q strong, .mes .mes_text q b {
+  background-image: var(--bella-cast-shout);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  font-weight: 700;
+}
+.mes[is_user="true"] .mes_text q strong, .mes[is_user="true"] .mes_text q b { background-image: var(--bella-user-shout); }
+.mes .mes_text q em, .mes .mes_text q i {
+  background-image: var(--bella-cast-whisper);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  font-size: 0.88em;
+}
+.mes[is_user="true"] .mes_text q em, .mes[is_user="true"] .mes_text q i { background-image: var(--bella-user-whisper); }
+/* quotes inside the 🌙 status panel: plain light text, no gradient */
+.mes .mes_text .bella-status-body q, .mes .mes_text .custom-bella-status-body q,
+.mes .mes_text .bella-status-body q *, .mes .mes_text .custom-bella-status-body q * {
+  background-image: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  color: #E3D8EE !important;
+  -webkit-text-fill-color: #E3D8EE !important;
+  font-size: inherit !important;
+  font-weight: inherit;
+  font-style: italic;
+}
+
+/* Belladonna · the lead's lines (needs the 🎨 Lead's Voice block + Lead Voice regex) */
+.mes .mes_text .bella-lead q, .mes .mes_text .custom-bella-lead q { background-image: var(--bella-lead-speech); }
+.mes .mes_text .bella-lead q strong, .mes .mes_text .custom-bella-lead q strong,
+.mes .mes_text .bella-lead q b, .mes .mes_text .custom-bella-lead q b { background-image: var(--bella-lead-shout); }
+.mes .mes_text .bella-lead q em, .mes .mes_text .custom-bella-lead q em,
+.mes .mes_text .bella-lead q i, .mes .mes_text .custom-bella-lead q i { background-image: var(--bella-lead-whisper); }
