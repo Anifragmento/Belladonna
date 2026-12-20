@@ -441,7 +441,7 @@
             "marker": false,
             "name": "🧰 Tracker Reset",
             "role": "system",
-            "content": "{{setvar::bk_bond:: }}{{setvar::bk_monitor:: }}{{setvar::bk_body:: }}{{setvar::bk_wardrobe:: }}{{setvar::bk_ties:: }}{{setvar::bk_ambitions:: }}{{setvar::bk_secrets:: }}{{setvar::bk_world:: }}{{setvar::bk_threads:: }}{{setvar::bk_pack:: }}{{setvar::bk_quest:: }}{{setvar::bk_party:: }}{{setvar::bk_standing:: }}{{trim}}",
+            "content": "{{setvar::bk_bond:: }}{{setvar::bk_monitor:: }}{{setvar::bk_body:: }}{{setvar::bk_wardrobe:: }}{{setvar::bk_ties:: }}{{setvar::bk_ambitions:: }}{{setvar::bk_secrets:: }}{{setvar::bk_world:: }}{{setvar::bk_threads:: }}{{setvar::bk_pack:: }}{{setvar::bk_quest:: }}{{setvar::bk_party:: }}{{setvar::bk_standing:: }}{{setvar::bk_knows:: }}{{trim}}",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -749,7 +749,7 @@
             "marker": false,
             "name": "📕 Tracker Book",
             "role": "system",
-            "content": "<status_rules>\nAfter the prose, end every reply with one status block. It does not count toward the word limit. Open it with <status> and close it with </status>. Inside, write first the 🕯️ line, then every section shown below, each kept as its own <details> block, in the same order, even when nothing changed (write — inside). Never drop, merge, or reorder sections. Fill each one from the story and update it from the previous status block: carry facts forward and change them only when the scene changes them. Never invent facts to fill a line. Never write {{user}}'s thoughts or feelings in it, and never mention it in the prose.\n\n<status>\n🕯️ Belladonna: [one short margin note in her voice]\n{{getvar::bk_bond}}{{getvar::bk_monitor}}{{getvar::bk_body}}{{getvar::bk_wardrobe}}{{getvar::bk_ties}}{{getvar::bk_ambitions}}{{getvar::bk_secrets}}{{getvar::bk_world}}{{getvar::bk_threads}}{{getvar::bk_pack}}{{getvar::bk_quest}}{{getvar::bk_party}}{{getvar::bk_standing}}\n</status>\n</status_rules>",
+            "content": "<status_rules>\nAfter the prose, end every reply with one status block. It does not count toward the word limit. Open it with <status> and close it with </status>. Inside, write first the 🕯️ line, then every section shown below, each kept as its own <details> block, in the same order, even when nothing changed (write — inside). Never drop, merge, or reorder sections. Fill each one from the story and update it from the previous status block: carry facts forward and change them only when the scene changes them. Never invent facts to fill a line. Never write {{user}}'s thoughts or feelings in it, and never mention it in the prose.\n\n<status>\n🕯️ Belladonna: [one short margin note in her voice]\n{{getvar::bk_bond}}{{getvar::bk_monitor}}{{getvar::bk_body}}{{getvar::bk_wardrobe}}{{getvar::bk_ties}}{{getvar::bk_ambitions}}{{getvar::bk_secrets}}{{getvar::bk_world}}{{getvar::bk_threads}}{{getvar::bk_pack}}{{getvar::bk_quest}}{{getvar::bk_party}}{{getvar::bk_standing}}{{getvar::bk_knows}}\n</status>\n</status_rules>",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -1259,6 +1259,20 @@
             "injection_order": 100,
             "injection_trigger": [],
             "forbid_overrides": false
+        },
+        {
+            "identifier": "485829a3-05f9-4d66-b347-8f48c5a509d4",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "name": "🔐 Knowledge",
+            "role": "system",
+            "content": "{{setvar::bk_knows::\n<details><summary>🔐 Knowledge</summary>\n• [secret or key fact, a few words]: knows [who · how: saw / heard / told by whom / found / guessed] · believes wrongly [who · what they think instead, or —] · in the dark [who it would matter to, or —]\n</details>}}\n<tracker name=\"knowledge\">\nKeep up to five secrets or facts that matter most to the story right now, across the whole cast, in the scene and out of it. Someone learns something only through a channel the story has shown or established: they saw it, heard it, were told (by whom), found evidence, or guessed it (marked as a guess). A lie someone was told is recorded as what they believe, never as the truth. {{user}}'s private thoughts and narration never reach anyone. Carry each entry forward from the previous status and change it only when the story changes who knows; drop it once it stops mattering. Characters act on what this list says they know, and nothing more.\n</tracker>",
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
         }
     ],
     "prompt_order": [
@@ -1624,6 +1638,10 @@
                 },
                 {
                     "identifier": "f5d2c603-952f-4f02-b951-39f1dbebc2c3",
+                    "enabled": false
+                },
+                {
+                    "identifier": "485829a3-05f9-4d66-b347-8f48c5a509d4",
                     "enabled": false
                 },
                 {

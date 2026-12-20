@@ -80,9 +80,9 @@ Belladonna is built to work on **affordable models** (DeepSeek, MiMo, Kimi, GLM)
 
 Every tracker is OFF by default. Turn on only the ones you want; 3 or 4 is plenty, since each costs a few hundred tokens.
 
-🖤 Bond · 🥀 Monitor · 🩸 Body · 🪞 Wardrobe · 🕸️ Ties · 🐍 Ambitions · 🗝️ Secrets · 🔮 World · 🕷️ Threads · ⚱️ Pack · 🗡️ Quest Sheet · 🦇 Party · ⚜️ Standing
+🖤 Bond · 🥀 Monitor · 🩸 Body · 🪞 Wardrobe · 🕸️ Ties · 🐍 Ambitions · 🗝️ Secrets · 🔮 World · 🕷️ Threads · ⚱️ Pack · 🗡️ Quest Sheet · 🦇 Party · ⚜️ Standing · 🔐 Knowledge (who knows which secret, and how)
 
-- **Drama picks:** Bond, Monitor, Secrets, Ties.
+- **Drama picks:** Bond, Monitor, Secrets, Ties, Knowledge.
 - **Adventure picks:** Party, Quest Sheet, Threads, Standing.
 - Keep 🧰 Tracker Reset (top) and 📕 Tracker Book (below Chat History) ON.
 - 📊 Classic Status is an all-in-one alternative. Use it **or** the Book, never both.
