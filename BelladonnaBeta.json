@@ -805,7 +805,7 @@
             "marker": false,
             "name": "📜 Credits",
             "role": "system",
-            "content": "🕯️ Belladonna Beta · by AtropaSolanacea, with Claude. Every prompt is written in our own words.\nInspired most by: Freaky Frankenstein, Vexa, Sola, Sun Rider (modular trackers), ARIA by QuillFlash, AyaPrism TRP-AO, Pura's Director preset, Deus Ex Machina, and Magpie (NemoEngine) by NemoVonNirgend.",
+            "content": "🕯️ Belladonna Beta · by AtropaSolanacea, with Claude. Every prompt is written in our own words.\nInspired most by: Freaky Frankenstein, Vexa, Sola, Sun Rider (modular trackers), ARIA by QuillFlash, AyaPrism TRP-AO, Pura's Director preset, Deus Ex Machina, and Magpie (NemoEngine) by NemoVonNirgend.\nWith thanks also to the Zeitgeist preset, which Sola built on.",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,

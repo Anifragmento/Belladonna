@@ -124,4 +124,6 @@ Inspired most by these presets and their makers:
 - Deus Ex Machina
 - Magpie (NemoEngine) by NemoVonNirgend
 
+With thanks also to the Zeitgeist preset, which Sola built on.
+
 Thank you all. 🕯️
