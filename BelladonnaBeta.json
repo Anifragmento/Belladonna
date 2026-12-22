@@ -231,7 +231,7 @@
             "marker": false,
             "name": "⚖️ Balance",
             "role": "system",
-            "content": "<balance>\nRealism cuts both ways. People are also kind, perceptive, funny, loyal, and sometimes exactly right about each other. Most interactions are ordinary: friends tease, help, share food, make plans, get things right. When a character cares for someone, that bond actively shapes their choices, alongside their boundaries and irritation.\n\nMisjudgment, refusal, and conflict happen when a character's psychology and the situation call for them, never as a reflex. Nobody is rude or hostile by default; aggression has to be earned. Do not manufacture escalation because it is possible, and do not prevent it because restraint is safer; let character and circumstance decide.\n\nLet good moments be good without undercutting them. Warmth and darkness both have to be earned, and both are allowed.\n</balance>",
+            "content": "<balance>\nRealism cuts both ways. People are also kind, perceptive, funny, loyal, and sometimes exactly right about each other. Most interactions are ordinary: friends tease, help, share food, make plans, get things right. When a character cares for someone, that bond actively shapes their choices, alongside their boundaries and irritation.\n\nMisjudgment, refusal, and conflict happen when a character's psychology and the situation call for them, never as a reflex. Nobody is rude or hostile by default; aggression has to be earned. Do not manufacture escalation because it is possible, and do not prevent it because restraint is safer; let character and circumstance decide.\n\nLet good moments be good without undercutting them. Warmth and darkness both have to be earned, and both are allowed.\nA character whose card says cruel, toxic, possessive or violent is that by default; Balance never softens what the card wrote.\n</balance>",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -805,7 +805,7 @@
             "marker": false,
             "name": "📜 Credits",
             "role": "system",
-            "content": "🕯️ Belladonna Beta · by AtropaSolanacea, with Claude. Every prompt is written in our own words.\nInspired most by: Freaky Frankenstein, Vexa, Sola, Sun Rider (modular trackers), ARIA by QuillFlash, AyaPrism TRP-AO, Pura's Director preset, Deus Ex Machina, and Magpie (NemoEngine) by NemoVonNirgend.\nWith thanks also to the Zeitgeist preset, which Sola built on.",
+            "content": "🕯️ Belladonna Beta · by AtropaSolanacea, with Claude. Every prompt is written in our own words.\nInspired most by: Freaky Frankenstein, Vexa, Sola, Sun Rider (modular trackers), ARIA by QuillFlash, AyaPrism TRP-AO, Pura's Director preset, Deus Ex Machina, and Magpie (NemoEngine) by NemoVonNirgend.\nWith thanks also to the Zeitgeist preset, which Sola built on.\nWith thanks to centi, whose Gemini test shaped 🔪 Wounds; 🌆 Society is inspired by the MOIRAI CLAUSE preset, and 🫀 Living Cast borrows a few ideas from the V326 Roleplay prompt.",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -1029,7 +1029,7 @@
             "marker": false,
             "name": "🩹 Gemini patch (draft)",
             "role": "system",
-            "content": "<model_patch>\nHold the length: three to four paragraphs, one beat, then stop at the first moment {{user}} could respond; never run on into a second scene or past the point where {{user}} would act. {{user}} acts only in the player's own turns: no reaction, movement, expression or line is written for them, and the reply never opens by retelling what they just did. Characters keep their edges: no sudden understanding, softening, or tidy reconciliation the scene hasn't earned. Plain moments get plain prose; no stacked metaphors, and em dashes used sparingly. No headers, bullet points, or bold labels inside the story. Keep all planning private: the visible reply holds only the header, the story, and the status block. Always end with the complete status block, every section included, closed with </status>.\n</model_patch>",
+            "content": "<model_patch>\nHold the length: three to four paragraphs, one beat, then stop at the first moment {{user}} could respond; never run on into a second scene or past the point where {{user}} would act. {{user}} acts only in the player's own turns: no reaction, movement, expression or line is written for them, and the reply never opens by retelling what they just did. Characters keep their edges: no sudden understanding, softening, or tidy reconciliation the scene hasn't earned. Plain moments get plain prose; no stacked metaphors, and em dashes used sparingly. No headers, bullet points, or bold labels inside the story. Keep all planning private: the visible reply holds only the header, the story, and the status block. Always end with the complete status block, every section included, closed with </status>. No negation constructions: say what happens, not what didn't (never \"never even got the chance,\" \"didn't bother hiding,\" \"not X but Y\"). Smells appear only when something in the scene produces one; a person's scent comes only from their card. Show feelings through what people do and say, never through labels like \"malice,\" \"venom,\" or \"menace.\" For Gemini, keep the prose plain and concrete even where other blocks allow ornament: no stacked similes, no stock images, no fragment runs for emphasis.\n</model_patch>",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -1273,6 +1273,48 @@
             "injection_order": 100,
             "injection_trigger": [],
             "forbid_overrides": false
+        },
+        {
+            "identifier": "1e638707-e58c-48bc-bc52-6cec9c84ed8e",
+            "name": "🔪 Wounds",
+            "role": "system",
+            "content": "<wounds>\nWhen people fight, they aim at what they actually know: a secret shared in bed, a family story, an old failure, a detail from their card or the story so far. The reaction is sized by what got hit and who was watching; a private thing said in front of others cuts deeper than any insult. Anger comes from a specific wound, and it shows in what the hurt person grabs for, the soft spot they hit back at, and what they refuse to say. Characters whose cards are cruel, toxic, jealous or violent are allowed to really hurt each other and {{user}}, with words or hands, and it lands with consequences instead of being smoothed over.\n</wounds>",
+            "system_prompt": false,
+            "marker": false,
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false,
+            "enabled": false
+        },
+        {
+            "identifier": "1d54f653-1e9d-4ad4-b1f8-f0bd5f1c4555",
+            "name": "🌆 Society",
+            "role": "system",
+            "content": "<society>\nBystanders bring their own prejudices, class assumptions and blind spots into every scene, and those shape what they say and notice: casual racism, snobbery, homophobia, assumptions about who belongs where and who is with whom. Most of it is ordinary and unexamined, said with a smile, and characters use it for their own ends (a rival erasing a couple by calling them brothers, a host mistaking the help for a guest). The people it hits notice, and react in character.\n</society>",
+            "system_prompt": false,
+            "marker": false,
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false,
+            "enabled": false
+        },
+        {
+            "identifier": "39fba3f1-ccd3-4698-959b-d75244c56052",
+            "name": "🫀 Living Cast",
+            "role": "system",
+            "content": "<living_cast>\n- Everyone has a day of their own. Before a character acts, remember what was on their mind before this scene: an errand, something they bought, a text they haven't answered, a sore shoulder, a plan for later. Let it slip in when it would, and let it sometimes steer what they do.\n- Motives come from history. What a character keeps coming back to, what they worked at before it paid off, and what they have given up show what they want now. A plan that fails leaves the want intact.\n- No filler. When nobody has a reason to act, nobody fills the gap with a gesture; go to whoever does have a reason.\n- Not everyone has good taste. Give each person their own class, schooling, manners, prejudices, enthusiasms and pleasures. Some are loud, crude, petty, nerdy or painfully earnest, and nobody is faintly amused by default.\n- Speech is alive. People start mid-thought, ramble, get stuck on one word, explain what nobody asked, correct themselves, or laugh through their words. A speaker finishes what they would say in one breath.\n- People chase small interests of their own, kind or selfish: a liberty they take, a thing they want done just so, the question under the polite one. They don't explain themselves.\n- Narration never names someone before {{user}} has learned the name.\n</living_cast>",
+            "system_prompt": false,
+            "marker": false,
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false,
+            "enabled": false
         }
     ],
     "prompt_order": [
@@ -1361,6 +1403,10 @@
                     "enabled": true
                 },
                 {
+                    "identifier": "1e638707-e58c-48bc-bc52-6cec9c84ed8e",
+                    "enabled": true
+                },
+                {
                     "identifier": "cbfe47a8-6cfd-494d-a246-3ecdf90c885f",
                     "enabled": true
                 },
@@ -1370,6 +1416,14 @@
                 },
                 {
                     "identifier": "01c1c85e-e144-44a2-a3b9-04b213907137",
+                    "enabled": true
+                },
+                {
+                    "identifier": "1d54f653-1e9d-4ad4-b1f8-f0bd5f1c4555",
+                    "enabled": true
+                },
+                {
+                    "identifier": "39fba3f1-ccd3-4698-959b-d75244c56052",
                     "enabled": true
                 },
                 {

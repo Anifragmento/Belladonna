@@ -26,6 +26,13 @@ Belladonna is built to work on **affordable models** (DeepSeek, MiMo, Kimi, GLM)
 | `BelladonnaBeta.json` | The preset, with its regex scripts included |
 | `BelladonnaCSS.txt` | The 🌙 status panel, phone bubbles and the lead's voice color |
 
+## New in this version
+- 🔪 **Wounds** (core, ON): fights aim at what people actually know, and toxic or cruel characters can really hurt.
+- 🌆 **Society** (core, ON): bystanders bring their own prejudices and class assumptions.
+- 🫀 **Living Cast** (core, ON): offscreen lives, motives from history, no filler beats, livelier speech.
+- ⚖️ **Balance** now keeps cruel or toxic cards as written.
+- 🩹 **Gemini patch** updated: no negation constructions, no invented smells, actions instead of emotion labels, plainer prose.
+
 ## 🕯️ Set up (once)
 
 1. **API Connections:** use Chat Completion.
