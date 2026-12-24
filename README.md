@@ -31,6 +31,7 @@ Belladonna is built to work on **affordable models** (DeepSeek, MiMo, Kimi, GLM)
 - 🌆 **Society** (core, ON): bystanders bring their own prejudices and class assumptions.
 - 🫀 **Living Cast** (core, ON): offscreen lives, motives from history, no filler beats, livelier speech.
 - ⚖️ **Balance** now keeps cruel or toxic cards as written.
+- 🗯️ **Close Voice** (core, ON): the narration borrows the focal character's slang, verdicts and petty bias; messier, more vivid dialogue.
 - 🩹 **Gemini patch** updated: no negation constructions, no invented smells, actions instead of emotion labels, plainer prose.
 
 ## 🕯️ Set up (once)

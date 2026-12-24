@@ -805,7 +805,7 @@
             "marker": false,
             "name": "📜 Credits",
             "role": "system",
-            "content": "🕯️ Belladonna Beta · by AtropaSolanacea, with Claude. Every prompt is written in our own words.\nInspired most by: Freaky Frankenstein, Vexa, Sola, Sun Rider (modular trackers), ARIA by QuillFlash, AyaPrism TRP-AO, Pura's Director preset, Deus Ex Machina, and Magpie (NemoEngine) by NemoVonNirgend.\nWith thanks also to the Zeitgeist preset, which Sola built on.\nWith thanks to centi, whose Gemini test shaped 🔪 Wounds; 🌆 Society is inspired by the MOIRAI CLAUSE preset, and 🫀 Living Cast borrows a few ideas from the V326 Roleplay prompt.",
+            "content": "🕯️ Belladonna Beta · by AtropaSolanacea, with Claude. Every prompt is written in our own words.\nInspired most by: Freaky Frankenstein, Vexa, Sola, Sun Rider (modular trackers), ARIA by QuillFlash, AyaPrism TRP-AO, Pura's Director preset, Deus Ex Machina, and Magpie (NemoEngine) by NemoVonNirgend.\nWith thanks also to the Zeitgeist preset, which Sola built on.\nWith thanks to centi, whose Gemini test shaped 🔪 Wounds and 🗯️ Close Voice; 🌆 Society is inspired by the MOIRAI CLAUSE preset, and 🫀 Living Cast borrows a few ideas from the V326 Roleplay prompt.",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -1315,6 +1315,20 @@
             "injection_trigger": [],
             "forbid_overrides": false,
             "enabled": false
+        },
+        {
+            "identifier": "de56fdf2-3274-4984-a9a9-efaa1273bd3a",
+            "name": "🗯️ Close Voice",
+            "role": "system",
+            "content": "<close_voice>\nThe narration sits inside the head of whoever the scene follows and borrows their mouth. It stays in clean, precise third person, but their slang, curses, verdicts and petty biases bleed into it mid-sentence: a snide label for someone they dislike, a judgment they would never say aloud, a word only they would use. The mood of the reply belongs to that person.\n\nOpen on something physical: grime, heat, the object in someone's hand, the work they're doing, then let a person walk in and ruin it. Weave speech with small, purposeful movements (a poke, a side-eye, a clap, a pause) instead of stacking dialogue tags.\n\nDialogue is messy and phonetic: each voice keeps its class, region, fillers, self-interruptions and bad logic. Italics mark vocal stress, mock quotes and the moment a brain stops; stretched vowels and capitals arrive only at real peaks.\n\nImpulses hit the body before the mind: someone talks themselves into a bad idea and commits to it with a straight face. Swearing, class friction and selfishness stay as rough as the character is.\n</close_voice>",
+            "system_prompt": false,
+            "marker": false,
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false,
+            "enabled": false
         }
     ],
     "prompt_order": [
@@ -1392,6 +1406,10 @@
                 },
                 {
                     "identifier": "20c75ffd-33a0-4e75-857b-8cc0c7ac2954",
+                    "enabled": true
+                },
+                {
+                    "identifier": "de56fdf2-3274-4984-a9a9-efaa1273bd3a",
                     "enabled": true
                 },
                 {
