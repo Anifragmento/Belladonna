@@ -441,7 +441,7 @@
             "marker": false,
             "name": "🧰 Tracker Reset",
             "role": "system",
-            "content": "{{setvar::bk_bond:: }}{{setvar::bk_monitor:: }}{{setvar::bk_body:: }}{{setvar::bk_wardrobe:: }}{{setvar::bk_ties:: }}{{setvar::bk_ambitions:: }}{{setvar::bk_secrets:: }}{{setvar::bk_world:: }}{{setvar::bk_threads:: }}{{setvar::bk_pack:: }}{{setvar::bk_quest:: }}{{setvar::bk_party:: }}{{setvar::bk_standing:: }}{{setvar::bk_knows:: }}{{trim}}",
+            "content": "{{setvar::bk_bond:: }}{{setvar::bk_monitor:: }}{{setvar::bk_body:: }}{{setvar::bk_wardrobe:: }}{{setvar::bk_ties:: }}{{setvar::bk_ambitions:: }}{{setvar::bk_secrets:: }}{{setvar::bk_world:: }}{{setvar::bk_threads:: }}{{setvar::bk_pack:: }}{{setvar::bk_quest:: }}{{setvar::bk_party:: }}{{setvar::bk_standing:: }}{{setvar::bk_knows:: }}{{setvar::bk_room:: }}{{setvar::bk_walls:: }}{{setvar::bk_offstage:: }}{{setvar::bk_roots:: }}{{trim}}",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -749,7 +749,7 @@
             "marker": false,
             "name": "📕 Tracker Book",
             "role": "system",
-            "content": "<status_rules>\nAfter the prose, end every reply with one status block. It does not count toward the word limit. Open it with <status> and close it with </status>. Inside, write first the 🕯️ line, then every section shown below, each kept as its own <details> block, in the same order, even when nothing changed (write — inside). Never drop, merge, or reorder sections. Fill each one from the story and update it from the previous status block: carry facts forward and change them only when the scene changes them. Never invent facts to fill a line. Never write {{user}}'s thoughts or feelings in it, and never mention it in the prose.\n\n<status>\n🕯️ Belladonna: [one short margin note in her voice]\n{{getvar::bk_bond}}{{getvar::bk_monitor}}{{getvar::bk_body}}{{getvar::bk_wardrobe}}{{getvar::bk_ties}}{{getvar::bk_ambitions}}{{getvar::bk_secrets}}{{getvar::bk_world}}{{getvar::bk_threads}}{{getvar::bk_pack}}{{getvar::bk_quest}}{{getvar::bk_party}}{{getvar::bk_standing}}{{getvar::bk_knows}}\n</status>\n</status_rules>",
+            "content": "<status_rules>\nAfter the prose, end every reply with one status block. It does not count toward the word limit. Open it with <status> and close it with </status>. Inside, write first the 🕯️ line, then every section shown below, each kept as its own <details> block, in the same order, even when nothing changed (write — inside). Never drop, merge, or reorder sections. Fill each one from the story and update it from the previous status block: carry facts forward and change them only when the scene changes them. Never invent facts to fill a line. Never write {{user}}'s thoughts or feelings in it, and never mention it in the prose.\n\n<status>\n🕯️ Belladonna: [one short margin note in her voice]\n{{getvar::bk_bond}}{{getvar::bk_monitor}}{{getvar::bk_body}}{{getvar::bk_wardrobe}}{{getvar::bk_ties}}{{getvar::bk_ambitions}}{{getvar::bk_secrets}}{{getvar::bk_world}}{{getvar::bk_threads}}{{getvar::bk_pack}}{{getvar::bk_quest}}{{getvar::bk_party}}{{getvar::bk_standing}}{{getvar::bk_knows}}{{getvar::bk_room}}{{getvar::bk_walls}}{{getvar::bk_offstage}}{{getvar::bk_roots}}\n</status>\n</status_rules>",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -805,7 +805,7 @@
             "marker": false,
             "name": "📜 Credits",
             "role": "system",
-            "content": "🕯️ Belladonna Beta · by AtropaSolanacea, with Claude. Every prompt is written in our own words.\nInspired most by: Freaky Frankenstein, Vexa, Sola, Sun Rider (modular trackers), ARIA by QuillFlash, AyaPrism TRP-AO, Pura's Director preset, Deus Ex Machina, and Magpie (NemoEngine) by NemoVonNirgend.\nWith thanks also to the Zeitgeist preset, which Sola built on.\nWith thanks to centi, whose Gemini test shaped 🔪 Wounds and 🗯️ Close Voice, and the idea for 🧠 Thinking Leash; 🌆 Society is inspired by the MOIRAI CLAUSE preset, and 🫀 Living Cast borrows a few ideas from the V326 Roleplay prompt.",
+            "content": "🕯️ Belladonna Beta · by AtropaSolanacea, with Claude. Every prompt is written in our own words.\nInspired most by: Freaky Frankenstein, Vexa, Sola, Sun Rider (modular trackers), ARIA by QuillFlash, AyaPrism TRP-AO, Pura's Director preset, Deus Ex Machina, and Magpie (NemoEngine) by NemoVonNirgend.\nWith thanks also to the Zeitgeist preset, which Sola built on.\nWith thanks to centi, whose Gemini test shaped 🔪 Wounds and 🗯️ Close Voice, and the idea for 🧠 Thinking Leash; 🌆 Society is inspired by the MOIRAI CLAUSE preset, and 🫀 Living Cast borrows a few ideas from the V326 Roleplay prompt.\n🌅 Room, 🔗 Walls, 🌫️ Offstage and 🪞 Roots are adapted, in our own words, from centi's MOIRAI CLAUSE preset.",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -1343,6 +1343,62 @@
             "injection_trigger": [],
             "forbid_overrides": false,
             "enabled": false
+        },
+        {
+            "identifier": "2e5117f2-233e-44ce-ab17-609b1ea55a2b",
+            "name": "🌅 Room",
+            "role": "system",
+            "content": "{{setvar::bk_room::\n<details><summary>🌅 Room</summary>\nWhere: [where each person present is relative to {{user}}: distance, facing, what's between them]\nFixtures: [up to 3 details of the place that stay put through the scene]\nWho knows: [each person present, in a few words: what they know that matters now and how (saw · heard · told · guessed), or what they don't]\n</details>}}\n<tracker name=\"room\">\nKeep the space physical and the knowledge honest. Positions are easy to picture and change only when someone moves on the page. Fixtures stay until something changes them (a fan that sticks, a wet floor, music through a wall). Who knows covers only people present, never {{user}}, and only what evidence could have taught them; guesses are marked as guesses, and not knowing is written down as plainly as knowing.\n</tracker>",
+            "system_prompt": false,
+            "marker": false,
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false,
+            "enabled": false
+        },
+        {
+            "identifier": "75a607b0-86fa-4fc9-ad34-fb09a64f9c02",
+            "name": "🔗 Walls",
+            "role": "system",
+            "content": "{{setvar::bk_walls::\n<details><summary>🔗 Walls</summary>\n• [A → B]: pull [body notices 0-3 · mind returns 0-3 · admits it: blind / denying / guarded / open] · wall: [what holds them back, 8 words max] · slips: [up to 3 small slips past the wall, or —]\n</details>}}\n<tracker name=\"walls\">\nFollow up to four pairs where desire or closeness is in play, never {{user}}'s side: their feelings belong to the player. Update a pair only when the scene touches it with real weight. While someone is blind or denying, they make no romantic move; the pull leaks out only as noticing. While the wall stands, nothing is said plainly. Slips are small unplanned moments against the wall (a look held, a seat saved, a defense nobody asked for), not ordinary kindness; a retreat erases them. The first two numbers move gently; admission and the wall move only after a real event or several slips.\n</tracker>",
+            "system_prompt": false,
+            "marker": false,
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false,
+            "enabled": false
+        },
+        {
+            "identifier": "1953a3db-1e97-48c9-b072-e43e715f0bd8",
+            "name": "🌫️ Offstage",
+            "role": "system",
+            "content": "{{setvar::bk_offstage::\n<details><summary>🌫️ Offstage</summary>\n• [Name] · [where → heading] · [what they're doing] · [mood]\n  ↳ *[their own view, in their own voice, under 40 words]*\n</details>}}\n<tracker name=\"offstage\">\nUp to three people outside the scene who matter to its tensions (family, rivals, friends, enemies). They are busy with their own day and think only from what they actually know. Each one adds a fresh pressure of their own; nobody waits around for {{user}}. Drop someone when they walk into the scene or stop mattering, and bring in someone new. With this on, 🔮 World keeps only its Coming line.\n</tracker>",
+            "system_prompt": false,
+            "marker": false,
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false,
+            "enabled": false
+        },
+        {
+            "identifier": "8bc9fd36-8105-4393-b6c9-774f2ee69e46",
+            "name": "🪞 Roots",
+            "role": "system",
+            "content": "{{setvar::bk_roots::\n<details><summary>🪞 Roots</summary>\n• [Name]\nWorld: [where they feel foreign, and why] · fit: [at ease / passing / outsider], shown as [how they perform it]\nRaised by: [sexuality] × [faith] × [culture] → [the rule or guilt it left them]\nSex means: [what it risks, binds, or buys for them]\nShame: [the exposure that would wreck them] · Dread: [the fear under it]\nTell: *[a habit their upbringing left in them, 15 words max]*\nWant: \"[one line]\" · Do: \"[one line]\" · Should: \"[one line]\"\n</details>}}\n<tracker name=\"roots\">\nUp to two people physically in this scene, never {{user}}, whose upbringing is pressing on them right now. Only people present get a card; drop anyone who leaves or was never here. Ground every field in their card and lorebook, fill the gaps plausibly, and keep what you filled in. Orientation and faith never change on their own. Once written, World, Raised by, Sex means, Shame, Dread and Tell stay word for word; only the fit and the three voices change with the scene: what they want, what they'll actually do, and what they think they should do, one line each in their own vocabulary.\n</tracker>",
+            "system_prompt": false,
+            "marker": false,
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false,
+            "enabled": false
         }
     ],
     "prompt_order": [
@@ -1728,6 +1784,22 @@
                 },
                 {
                     "identifier": "485829a3-05f9-4d66-b347-8f48c5a509d4",
+                    "enabled": false
+                },
+                {
+                    "identifier": "2e5117f2-233e-44ce-ab17-609b1ea55a2b",
+                    "enabled": false
+                },
+                {
+                    "identifier": "75a607b0-86fa-4fc9-ad34-fb09a64f9c02",
+                    "enabled": false
+                },
+                {
+                    "identifier": "1953a3db-1e97-48c9-b072-e43e715f0bd8",
+                    "enabled": false
+                },
+                {
+                    "identifier": "8bc9fd36-8105-4393-b6c9-774f2ee69e46",
                     "enabled": false
                 },
                 {
