@@ -805,7 +805,7 @@
             "marker": false,
             "name": "📜 Credits",
             "role": "system",
-            "content": "🕯️ Belladonna Beta · by AtropaSolanacea, with Claude. Every prompt is written in our own words.\nInspired most by: Freaky Frankenstein, Vexa, Sola, Sun Rider (modular trackers), ARIA by QuillFlash, AyaPrism TRP-AO, Pura's Director preset, Deus Ex Machina, and Magpie (NemoEngine) by NemoVonNirgend.\nWith thanks also to the Zeitgeist preset, which Sola built on.\nWith thanks to centi, whose Gemini test shaped 🔪 Wounds and 🗯️ Close Voice; 🌆 Society is inspired by the MOIRAI CLAUSE preset, and 🫀 Living Cast borrows a few ideas from the V326 Roleplay prompt.",
+            "content": "🕯️ Belladonna Beta · by AtropaSolanacea, with Claude. Every prompt is written in our own words.\nInspired most by: Freaky Frankenstein, Vexa, Sola, Sun Rider (modular trackers), ARIA by QuillFlash, AyaPrism TRP-AO, Pura's Director preset, Deus Ex Machina, and Magpie (NemoEngine) by NemoVonNirgend.\nWith thanks also to the Zeitgeist preset, which Sola built on.\nWith thanks to centi, whose Gemini test shaped 🔪 Wounds and 🗯️ Close Voice, and the idea for 🧠 Thinking Leash; 🌆 Society is inspired by the MOIRAI CLAUSE preset, and 🫀 Living Cast borrows a few ideas from the V326 Roleplay prompt.",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -1329,6 +1329,20 @@
             "injection_trigger": [],
             "forbid_overrides": false,
             "enabled": false
+        },
+        {
+            "identifier": "85daf463-168d-40c4-a6ac-77694c364415",
+            "name": "🧠 Thinking Leash",
+            "role": "system",
+            "content": "<thinking_style>\nWhen you think before replying, think in short telegraphic bullets in plain words, about 25 words each, in at most three sections:\n1. Goal: what this reply needs to do, in one line.\n2. People: who is present, what each wants right now, and what {{user}} just did.\n3. Status: one bullet per status line or tracker that changes, with its new value; skip the ones that don't change.\nDecide once, then write. Never draft the reply inside the thinking.\n</thinking_style>",
+            "system_prompt": false,
+            "marker": false,
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false,
+            "enabled": false
         }
     ],
     "prompt_order": [
@@ -1762,6 +1776,10 @@
                 },
                 {
                     "identifier": "fbfe26ed-68bd-444d-a9f4-c48b2f47b129",
+                    "enabled": false
+                },
+                {
+                    "identifier": "85daf463-168d-40c4-a6ac-77694c364415",
                     "enabled": false
                 },
                 {
