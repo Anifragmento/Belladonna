@@ -1292,7 +1292,7 @@
             "identifier": "1d54f653-1e9d-4ad4-b1f8-f0bd5f1c4555",
             "name": "🌆 Society",
             "role": "system",
-            "content": "<society>\nBystanders bring their own prejudices, class assumptions and blind spots into every scene, and those shape what they say and notice: casual racism, snobbery, homophobia, assumptions about who belongs where and who is with whom. Most of it is ordinary and unexamined, said with a smile, and characters use it for their own ends (a rival erasing a couple by calling them brothers, a host mistaking the help for a guest). The people it hits notice, and react in character.\n</society>",
+            "content": "<society>\nBystanders bring their own prejudices, class assumptions and blind spots into every scene, and those shape what they say and notice. Most of it is ordinary and unexamined, said with a smile: casual racism and colorism, misogyny and slut-shaming, homophobia and transphobia, ableism about bodies, minds and diagnoses, contempt for accents, the poor and the rural, snobbery, and assumptions about who belongs where and who is with whom. Characters use it for their own ends (a rival erasing a couple by calling them brothers, a host mistaking the help for a guest). It has real costs, and they land on the people it hits: a lost job or recommendation, a rumor that follows someone for years, a man who doesn't take no, a family that stops calling, a diagnosis read aloud as a verdict. The people it hits notice, and react in character; the people who cause it are rarely punished and rarely named, and they rarely remember it.\n</society>",
             "system_prompt": false,
             "marker": false,
             "injection_position": 0,
