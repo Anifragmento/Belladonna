@@ -29,11 +29,13 @@ Belladonna is built to work on **affordable models** (DeepSeek, MiMo, Kimi, GLM)
 | `BelladonnaCSS.txt` | The 🌙 status panel, phone bubbles and the lead's voice color |
 
 ## New in this version (Dec 28)
+- 🎬 **Cutaways** (new, ON; Dec 29): about one reply in three also follows someone else, somewhere else, in a short scene of its own, marked with ⁂. For more, change the roll from `1d3` to `1d2` and its numbers to match; for none, turn it OFF.
+- 🕯️ **Belladonna's jokes land once** (Dec 29): each margin note is new, so a favorite line doesn't come back in every reply.
 - 🖋️ **Three prose styles** (pick ONE; they sit right after Chat History): 🕯️ **Candlelight** (explicit, short paragraphs, dialogue first), 🌹 **Velvet** (novel texture, lighter, leaves hooks for you), 🌑 **Nightshade** (lush and purple, inner life at the center; ON by default). They replace ✒️ Prose Style, which stays OFF.
 - 🕯️ **Belladonna is the author now.** Core Directives and Continuity speak in her voice: the chat is her manuscript, and MemoryBooks memories are chapters she already wrote. Her margin note grew to 3–6 sentences: her opinion of what everyone did, a line from a poet, novelist or philosopher tied to the scene, and a little Cajun French.
 - 🔥 **Smut rewritten** with centi: character × desire × relationship × circumstance, defined; foreplay as a main course; real bodies (hair, periods, soreness) taken from the card and persona; breasts, ass and anal; mess, taste and engorgement; sex as weapon or apology; the minutes after; consent lived, not narrated; real risk (pregnancy, infection, who's on birth control). It now sits **In-chat at depth 1**, so it pulls harder.
 - 🎭 **Myself, Me and I** and 🎴 **Prosopon** (trackers by centi, OFF): a character's real want, rehearsed inner monologue and messy thoughts fighting it out; NPC masks, goals, hidden facts and impulses that grow until they act.
-- 🩹 **DeepSeek patch:** card traits (grabby, jealous, crude, cruel) show as written, even on a calm afternoon.
+- 🩹 **DeepSeek patch:** card traits (grabby, jealous, crude, cruel) show as written, even on a calm afternoon. Trimmed on Dec 29: it no longer repeats what other blocks say.
 - 💭 **Intrusive Flashes** come a little more often.
 
 ## Earlier
