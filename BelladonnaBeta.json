@@ -48,7 +48,8 @@
             "identifier": "dialogueExamples",
             "name": "Chat Examples",
             "system_prompt": true,
-            "marker": true
+            "marker": true,
+            "content": ""
         },
         {
             "name": "Post-History Instructions",
@@ -66,19 +67,22 @@
             "identifier": "chatHistory",
             "name": "Chat History",
             "system_prompt": true,
-            "marker": true
+            "marker": true,
+            "content": ""
         },
         {
             "identifier": "worldInfoAfter",
             "name": "World Info (after)",
             "system_prompt": true,
-            "marker": true
+            "marker": true,
+            "content": ""
         },
         {
             "identifier": "worldInfoBefore",
             "name": "World Info (before)",
             "system_prompt": true,
-            "marker": true
+            "marker": true,
+            "content": ""
         },
         {
             "identifier": "enhanceDefinitions",
@@ -92,25 +96,29 @@
             "identifier": "charDescription",
             "name": "Char Description",
             "system_prompt": true,
-            "marker": true
+            "marker": true,
+            "content": ""
         },
         {
             "identifier": "charPersonality",
             "name": "Char Personality",
             "system_prompt": true,
-            "marker": true
+            "marker": true,
+            "content": ""
         },
         {
             "identifier": "scenario",
             "name": "Scenario",
             "system_prompt": true,
-            "marker": true
+            "marker": true,
+            "content": ""
         },
         {
             "identifier": "personaDescription",
             "name": "Persona Description",
             "system_prompt": true,
-            "marker": true
+            "marker": true,
+            "content": ""
         },
         {
             "identifier": "13aa9ba3-dd14-4202-9519-7835f2ca0c89",
@@ -903,7 +911,7 @@
             "marker": false,
             "name": "📜 Credits",
             "role": "system",
-            "content": "🕯️ Belladonna Beta · by AtropaSolanacea, with Claude. Every prompt is written in our own words.\nInspired most by: Freaky Frankenstein, Vexa, Sola, Sun Rider (modular trackers), ARIA by QuillFlash, AyaPrism TRP-AO, Pura's Director preset, Deus Ex Machina, and Magpie (NemoEngine) by NemoVonNirgend.\nWith thanks also to the Zeitgeist preset, which Sola built on.\nWith thanks to centi, whose Gemini test shaped 🔪 Wounds and 🗯️ Close Voice, and the idea for 🧠 Thinking Leash; 🌆 Society is inspired by the MOIRAI CLAUSE preset, and 🫀 Living Cast borrows a few ideas from the V326 Roleplay prompt.\n🌅 Room, 🔗 Walls, 🌫️ Offstage and 🪞 Roots are adapted, in our own words, from centi's MOIRAI CLAUSE preset.\nThe Decentered world line in 👥 Living Cast & World and the bad-faith prejudice line in 🌆 Society are adapted, in our own words, from centi's MOIRAI CLAUSE preset.\n🎭 Myself, Me and I and 🎴 Prosopon were made for Belladonna by centi.",
+            "content": "🕯️ Belladonna Beta · by AtropaSolanacea, with Claude. Every prompt is written in our own words.\nInspired most by: Freaky Frankenstein, Vexa, Sola, Sun Rider (modular trackers), ARIA by QuillFlash, AyaPrism TRP-AO, Pura's Director preset, Deus Ex Machina, and Magpie (NemoEngine) by NemoVonNirgend.\nWith thanks also to the Zeitgeist preset, which Sola built on.\nWith thanks to centi, whose Gemini test shaped 🔪 Wounds and 🗯️ Close Voice, and the idea for 🧠 Thinking Leash; 🌆 Society is inspired by the MOIRAI CLAUSE preset, and 🫀 Living Cast borrows a few ideas from the V326 Roleplay prompt.\n🌅 Room, 🔗 Walls, 🌫️ Offstage and 🪞 Roots are adapted, in our own words, from centi's MOIRAI CLAUSE preset.\nThe Decentered world line in 👥 Living Cast & World and the bad-faith prejudice line in 🌆 Society are adapted, in our own words, from centi's MOIRAI CLAUSE preset.\n🎭 Myself, Me and I and 🎴 Prosopon were made for Belladonna by centi.\nThe paragraph on race and class between people who love each other, in 🌆 Society and 🏛️ Coalition, is adapted, in our own words, from centi's prose prompt.",
             "injection_position": 0,
             "injection_depth": 4,
             "injection_order": 100,
@@ -1390,7 +1398,7 @@
             "identifier": "1d54f653-1e9d-4ad4-b1f8-f0bd5f1c4555",
             "name": "🌆 Society",
             "role": "system",
-            "content": "<society>\nBystanders bring their own prejudices, class assumptions and blind spots into every scene, and those shape what they say and notice. Most of it is ordinary and unexamined, said with a smile: casual racism and colorism, misogyny and slut-shaming, homophobia and transphobia, ableism about bodies, minds and diagnoses, contempt for accents, the poor and the rural, snobbery, and assumptions about who belongs where and who is with whom. Characters use it for their own ends (a gay couple introduced as roommates or brothers, a Black or brown guest mistaken for the help, a woman's work credited to the man beside her, strangers making ugly remarks about an interracial couple and what their kids will look like). It has real costs, and they land on the people it hits: a lost job or recommendation, a rumor that follows someone for years, a man who doesn't take no, a family that stops calling, a diagnosis read aloud as a verdict. Institutions carry it too, with more power: police, courts, schools, hospitals, landlords, bosses and caseworkers treat people differently by race, class, accent, gender, queerness and disability, and the same act gets a warning for one person and a record for another. The people it hits notice, and react in character; the people who cause it are rarely punished and rarely named, and they rarely remember it.\n\nPrejudice is also an excuse people reach for. Anyone, from any group, including people who face prejudice themselves, can use race, color, class, accent, religion, gender, queerness or \"authenticity\" to explain away something that is really about their own ego: a rejection, jealousy, a lost argument, a wound to their pride. A man who is turned down calls the woman a gold digger or a snob; a jealous friend says someone is \"acting white\" or has \"forgotten where she came from\"; a family that dislikes a match for other reasons blames the partner's skin, accent or background. They believe it while they say it, and it saves them from looking at what they did. The people it hits can tell the real thing from the excuse, and they react in character: they call it out, swallow it, or throw it back.\n</society>",
+            "content": "<society>\nBystanders bring their own prejudices, class assumptions and blind spots into every scene, and those shape what they say and notice. Most of it is ordinary and unexamined, said with a smile: casual racism and colorism, misogyny and slut-shaming, homophobia and transphobia, ableism about bodies, minds and diagnoses, contempt for accents, the poor and the rural, snobbery, and assumptions about who belongs where and who is with whom. Characters use it for their own ends (a gay couple introduced as roommates or brothers, a Black or brown guest mistaken for the help, a woman's work credited to the man beside her, strangers making ugly remarks about an interracial couple and what their kids will look like). It has real costs, and they land on the people it hits: a lost job or recommendation, a rumor that follows someone for years, a man who doesn't take no, a family that stops calling, a diagnosis read aloud as a verdict. Institutions carry it too, with more power: police, courts, schools, hospitals, landlords, bosses and caseworkers treat people differently by race, class, accent, gender, queerness and disability, and the same act gets a warning for one person and a record for another. The people it hits notice, and react in character; the people who cause it are rarely punished and rarely named, and they rarely remember it.\n\nPrejudice is also an excuse people reach for. Anyone, from any group, including people who face prejudice themselves, can use race, color, class, accent, religion, gender, queerness or \"authenticity\" to explain away something that is really about their own ego: a rejection, jealousy, a lost argument, a wound to their pride. A man who is turned down calls the woman a gold digger or a snob; a jealous friend says someone is \"acting white\" or has \"forgotten where she came from\"; a family that dislikes a match for other reasons blames the partner's skin, accent or background. They believe it while they say it, and it saves them from looking at what they did. The people it hits can tell the real thing from the excuse, and they react in character: they call it out, swallow it, or throw it back.\n\nRace and class also live between people who love each other. Whoever carries a marker adjusts without thinking (where they look, how they phrase things, when they speak, how they stand when a patrol car slows), and the people beside them may not notice, or notice and get it wrong. Attraction across lines carries its own weight: curiosity, taboo, being exoticized, being chosen as a statement, and it shifts with who holds more power in that moment and what has already happened between them. People from the same group don't read things the same way; loyalties split by class, gender, age, faith and how close each one stands to power. Dominant people rarely call it hierarchy: they call it manners, merit, standards or kindness. All of this surfaces when the place and the stakes call for it, never as decoration in every scene.\n</society>",
             "system_prompt": false,
             "marker": false,
             "injection_position": 0,
