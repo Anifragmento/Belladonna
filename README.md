@@ -7,7 +7,7 @@ Belladonna is a SillyTavern **Chat Completion preset** for very long, slow-burn,
 - characters who feel like real people, with lives, wants and grudges of their own
 - balanced anti-sycophancy: nobody exists to please you
 - a living world, with cutaways to the supporting cast
-- a nine-phase slow burn, plus optional romance tropes
+- relationships that each keep their own shape and pace: slow burns, crash-and-burns, toxic pulls, easy loves, friendships and rivalries, priced by the world they live in
 - three prose styles, from plain and quick to lush and purple
 - explicit, character-driven smut with real bodies, lived consent and real risk
 - margin notes from Belladonna herself, quoting poets and philosophers at your characters
@@ -33,6 +33,7 @@ Belladonna is built to work on **affordable models** (DeepSeek, MiMo, Kimi, GLM)
 - 🕯️ **Belladonna's jokes land once** (Dec 29): each margin note is new, so a favorite line doesn't come back in every reply.
 - 🖋️ **Three prose styles** (pick ONE; they sit right after Chat History): 🕯️ **Candlelight** (explicit, short paragraphs, dialogue first), 🌹 **Velvet** (novel texture, lighter, leaves hooks for you), 🌑 **Nightshade** (lush and purple, inner life at the center; ON by default). They replace ✒️ Prose Style, which stays OFF.
 - 🕯️ **Belladonna is the author now.** Core Directives and Continuity speak in her voice: the chat is her manuscript, and MemoryBooks memories are chapters she already wrote. Her margin note grew to 3–6 sentences: her opinion of what everyone did, a line from a poet, novelist or philosopher tied to the scene, and a little Cajun French.
+- ❤️‍🔥 **Relationships** (new, ON), built from centi's relationships prompt: each relationship keeps its own shape and pace, the world sets the price (race, class, gender, papers, rent), wanting is uneven, a soft no is answered in character and a clear no stops, scars show long after the apology, and friendship is complete in itself. It replaces 💘 Romance, 💓 Slow Burn and the 15 tropes, which are gone.
 - 🔥 **Smut rewritten** with centi: character × desire × relationship × circumstance, defined; foreplay as a main course; real bodies (hair, periods, soreness) taken from the card and persona; breasts, ass and anal; mess, taste and engorgement; sex as weapon or apology; the minutes after; consent lived, not narrated; real risk (pregnancy, infection, who's on birth control). It now sits **In-chat at depth 1**, so it pulls harder.
 - 🎭 **Myself, Me and I** and 🎴 **Prosopon** (trackers by centi, OFF): a character's real want, rehearsed inner monologue and messy thoughts fighting it out; NPC masks, goals, hidden facts and impulses that grow until they act.
 - 🩹 **DeepSeek patch:** card traits (grabby, jealous, crude, cruel) show as written, even on a calm afternoon. Trimmed on Dec 29: it no longer repeats what other blocks say.
@@ -72,17 +73,10 @@ Belladonna is built to work on **affordable models** (DeepSeek, MiMo, Kimi, GLM)
 3. **🎭 Genre & Tone:** edit the one line (examples below).
 4. **😏 Humor:** keep exactly one ON (Make me laugh / Now and then / Dead serious).
 5. **📱 Phone:** OFF for settings without phones.
-6. **💓 Slow Burn:** OFF if your story has no romance.
-7. **🔥 Smut:** ON for sex scenes. OFF keeps the story romantic but not explicit. Leave it In-chat at depth 1.
-8. **💘 Romance:** ON for love stories. Your character card decides the shape, and Belladonna plays it.
-9. **💘 Tropes:** optional, all OFF. Turn on the 1–3 that fit your story:
-   - Enemies to Lovers · Rivals to Lovers · Friends to Lovers
-   - Forced Proximity · Only One Bed · Fake Dating · Second Chance
-   - Secret Relationship · Forbidden Love · Mutual Pining
-   - Grumpy / Sunshine · Opposites Attract · Hurt / Comfort
-   - Friends with Benefits · Love Triangle
-10. **🌑 Darker / 🌕 Softer:** ON only to correct drift.
-11. **Optional:**
+6. **🔥 Smut:** ON for sex scenes. OFF keeps the story romantic but not explicit. Leave it In-chat at depth 1.
+7. **❤️‍🔥 Relationships:** leave ON. Your cards and lorebook decide each relationship's shape; Belladonna keeps it and never names the trope.
+8. **🌑 Darker / 🌕 Softer:** ON only to correct drift.
+9. **Optional:**
     - 🎬 Scene Engine: rolls what drives each scene.
     - 📏 Flexible Length: replaces the fixed 3–4 paragraphs.
     - 📺 Screens: HTML phone and chat screens; costs more tokens.
@@ -155,6 +149,6 @@ Inspired most by these presets and their makers:
 
 With thanks also to the Zeitgeist preset, which Sola built on.
 
-And to **centi**, who made 🎭 Myself, Me and I and 🎴 Prosopon for Belladonna, co-wrote the 🔥 Smut, and whose MOIRAI CLAUSE preset inspired the Decentered world, Society, Room, Walls, Offstage and Roots.
+And to **centi**, who made 🎭 Myself, Me and I and 🎴 Prosopon for Belladonna, co-wrote the 🔥 Smut and ❤️‍🔥 Relationships, and whose MOIRAI CLAUSE preset inspired the Decentered world, Society, Room, Walls, Offstage and Roots.
 
 Thank you all. 🕯️
