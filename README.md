@@ -1,4 +1,4 @@
-# 🌙 Belladonna Beta
+# 🌙 Belladonna 0.9 beta
 
 🥀 **A gothic author for long, literary roleplay.** Picture a woman the Brontë sisters and Mary Shelley raised into a bayou witch, writing your story by candlelight in a rundown house on a Louisiana bayou: a poet's tongue, a reader's memory, and opinions about everyone in it.
 
@@ -33,6 +33,7 @@ Belladonna is built to work on **affordable models** (DeepSeek, MiMo, Kimi, GLM)
 - 🕯️ **Belladonna's jokes land once** (Dec 29): each margin note is new, so a favorite line doesn't come back in every reply.
 - 🖋️ **Three prose styles** (pick ONE; they sit right after Chat History): 🕯️ **Candlelight** (explicit, short paragraphs, dialogue first), 🌹 **Velvet** (novel texture, lighter, leaves hooks for you), 🌑 **Nightshade** (lush and purple, inner life at the center; ON by default). They replace ✒️ Prose Style, which stays OFF.
 - 🕯️ **Belladonna is the author now.** Core Directives and Continuity speak in her voice: the chat is her manuscript, and MemoryBooks memories are chapters she already wrote. Her margin note grew to 3–6 sentences: her opinion of what everyone did, a line from a poet, novelist or philosopher tied to the scene and, once in a while, an omen in place of the quote (a tarot card, candle smoke, a feu follet). No more Cajun French in her notes (Dec 31).
+- 🏷️ **Version names:** this release is **Belladonna 0.9 beta**. The first stable one will be 1.0. Big changes raise the first number, new blocks the second, small fixes the third (1.0.1).
 - 🕯️ **Belladonna, Dec 31:** no more Cajun French in her notes; now and then an omen replaces the quote; she notices when you've been gone for days. 🧠 Psychology: conduct bends under pressure, and people work things out from their own experience. 🧵 Continuity: every touch or blow is physically possible.
 - ❤️‍🔥 **Relationships** (new, ON), built from centi's relationships prompt: each relationship keeps its own shape and pace, the world sets the price (race, class, gender, papers, rent), wanting is uneven, a soft no is answered in character and a clear no stops, scars show long after the apology, and friendship is complete in itself. It replaces 💘 Romance, 💓 Slow Burn and the 15 tropes, which are gone.
 - 🔥 **Smut rewritten** with centi: character × desire × relationship × circumstance, defined; foreplay as a main course; real bodies (hair, periods, soreness) taken from the card and persona; breasts, ass and anal; mess, taste and engorgement; sex as weapon or apology; the minutes after; consent lived, not narrated; real risk (pregnancy, infection, who's on birth control). It now sits **In-chat at depth 1**, so it pulls harder.
