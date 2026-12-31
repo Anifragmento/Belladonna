@@ -1,4 +1,4 @@
-# 🌙 Belladonna 0.9.3 beta
+# 🌙 Belladonna 0.9.4 beta
 
 🥀 **A gothic author for long, literary roleplay.** Picture a woman the Brontë sisters and Mary Shelley raised into a bayou witch, writing your story by candlelight in a rundown house on a Louisiana bayou: a poet's tongue, a reader's memory, and opinions about everyone in it.
 
@@ -33,6 +33,7 @@ Belladonna is built to work on **affordable models** (DeepSeek, MiMo, Kimi, GLM)
 - 🕯️ **Belladonna's jokes land once** (Dec 29): each margin note is new, so a favorite line doesn't come back in every reply.
 - 🖋️ **Three prose styles** (pick ONE; they sit right after Chat History): 🕯️ **Candlelight** (explicit, short paragraphs, dialogue first), 🌹 **Velvet** (novel texture, lighter, leaves hooks for you), 🌑 **Nightshade** (lush and purple, inner life at the center; ON by default). They replaced the old ✒️ Prose Style.
 - 🕯️ **Belladonna is the author now.** Core Directives and Continuity speak in her voice: the chat is her manuscript, and MemoryBooks memories are chapters she already wrote. Her margin note grew to 3–6 sentences: her opinion of what everyone did, a line from a poet, novelist or philosopher tied to the scene and, once in a while, an omen in place of the quote (a tarot card, candle smoke, a feu follet). No more Cajun French in her notes (Dec 31).
+- ⚖️ **0.9.4:** 🧠 Psychology has a resolve roll: when someone pushes against a value a character holds (seduction, a dare, a bribe, guilt), a d10 plus their temperament decides if they hold the line, bend a little, or give in at a price. Inspired by the MoralityTable by icestrike4200 on Reddit.
 - 🎲 **0.9.3:** the dice (Cutaways, World Dice, Plot Engine) now have a fallback: if your frontend doesn't fill in `{{roll}}`, the model rolls in its head.
 - 🧹 **0.9.2:** cleanup. Removed 🎬 Scene Engine (Plot Engine and Craft already move the scene) and the old blocks that were only kept as "merged" or "replaced".
 - 💭 **0.9.1:** Intrusive Flashes show up more often (one in most replies with another character present), and a swallowed flash is still written before the character pushes it down.
