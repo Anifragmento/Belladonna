@@ -1,4 +1,4 @@
-# 🌙 Belladonna 0.9.1 beta
+# 🌙 Belladonna 0.9.2 beta
 
 🥀 **A gothic author for long, literary roleplay.** Picture a woman the Brontë sisters and Mary Shelley raised into a bayou witch, writing your story by candlelight in a rundown house on a Louisiana bayou: a poet's tongue, a reader's memory, and opinions about everyone in it.
 
@@ -31,8 +31,9 @@ Belladonna is built to work on **affordable models** (DeepSeek, MiMo, Kimi, GLM)
 ## New in this version (Dec 28)
 - 🎬 **Cutaways** (new, ON; Dec 29): about one reply in three also follows someone else, somewhere else, in a short scene of its own, marked with ⁂. For more, change the roll from `1d3` to `1d2` and its numbers to match; for none, turn it OFF.
 - 🕯️ **Belladonna's jokes land once** (Dec 29): each margin note is new, so a favorite line doesn't come back in every reply.
-- 🖋️ **Three prose styles** (pick ONE; they sit right after Chat History): 🕯️ **Candlelight** (explicit, short paragraphs, dialogue first), 🌹 **Velvet** (novel texture, lighter, leaves hooks for you), 🌑 **Nightshade** (lush and purple, inner life at the center; ON by default). They replace ✒️ Prose Style, which stays OFF.
+- 🖋️ **Three prose styles** (pick ONE; they sit right after Chat History): 🕯️ **Candlelight** (explicit, short paragraphs, dialogue first), 🌹 **Velvet** (novel texture, lighter, leaves hooks for you), 🌑 **Nightshade** (lush and purple, inner life at the center; ON by default). They replaced the old ✒️ Prose Style.
 - 🕯️ **Belladonna is the author now.** Core Directives and Continuity speak in her voice: the chat is her manuscript, and MemoryBooks memories are chapters she already wrote. Her margin note grew to 3–6 sentences: her opinion of what everyone did, a line from a poet, novelist or philosopher tied to the scene and, once in a while, an omen in place of the quote (a tarot card, candle smoke, a feu follet). No more Cajun French in her notes (Dec 31).
+- 🧹 **0.9.2:** cleanup. Removed 🎬 Scene Engine (Plot Engine and Craft already move the scene) and the old blocks that were only kept as "merged" or "replaced".
 - 💭 **0.9.1:** Intrusive Flashes show up more often (one in most replies with another character present), and a swallowed flash is still written before the character pushes it down.
 - 🏷️ **Version names:** this release is **Belladonna 0.9 beta**. The first stable one will be 1.0. Big changes raise the first number, new blocks the second, small fixes the third (1.0.1).
 - 🕯️ **Belladonna, Dec 31:** no more Cajun French in her notes; now and then an omen replaces the quote; she notices when you've been gone for days. 🧠 Psychology: conduct bends under pressure, and people work things out from their own experience. 🧵 Continuity: every touch or blow is physically possible.
@@ -80,7 +81,6 @@ Belladonna is built to work on **affordable models** (DeepSeek, MiMo, Kimi, GLM)
 7. **❤️‍🔥 Relationships:** leave ON. Your cards and lorebook decide each relationship's shape; Belladonna keeps it and never names the trope.
 8. **🌑 Darker / 🌕 Softer:** ON only to correct drift.
 9. **Optional:**
-    - 🎬 Scene Engine: rolls what drives each scene.
     - 📏 Flexible Length: replaces the fixed 3–4 paragraphs.
     - 📺 Screens: HTML phone and chat screens; costs more tokens.
     - 🎨 Lead's Voice: colors the lead's dialogue.
