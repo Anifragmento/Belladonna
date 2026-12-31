@@ -67,7 +67,7 @@ Belladonna is built to work on **affordable models** (DeepSeek, MiMo, Kimi, GLM)
 
 1. **🩹 Model patches:** turn ON the one for your model and keep the others OFF.
    - Patches: DeepSeek V4 · MiMo · Kimi · GLM 4.7 · GLM 5.3 · Gemma · Gemini (draft, untested).
-   - Most use temp 1.0 · top-p 0.95 · top-k 0 · min-p 0.
+   - Default: temp 0.82 · top-p 0.95 · top-k 0 · min-p 0 · reasoning effort medium (higher temps and effort made DeepSeek ramble).
    - Kimi (non-thinking): temp 0.65 · top-p 0.9 · repetition penalty 1.05.
 2. **🖋️ Prose style:** keep exactly one ON (🕯️ Candlelight / 🌹 Velvet / 🌑 Nightshade).
 3. **🎭 Genre & Tone:** edit the one line (examples below).
