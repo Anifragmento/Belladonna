@@ -1,5 +1,5 @@
 {
-    "temperature": 1,
+    "temperature": 0.82,
     "frequency_penalty": 0,
     "presence_penalty": 0,
     "top_p": 0.95,
@@ -1694,7 +1694,7 @@
     "function_calling": false,
     "tool_call_recurse_limit": 5,
     "show_thoughts": false,
-    "reasoning_effort": "auto",
+    "reasoning_effort": "medium",
     "verbosity": "auto",
     "enable_web_search": false,
     "seed": -1,
